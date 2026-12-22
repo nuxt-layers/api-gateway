@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "1",
+  "name": "@nuxt-layers/api-gateway",
+  "version": "0.0.0",
+  "classification": "technical",
+  "status": "target-contract",
+  "provides": [
+    {
+      "capability": "ApiGateway",
+      "contractVersion": "1",
+      "interfaces": [
+        "route-composition",
+        "api-exposure",
+        "exposure-description",
+        "exposure-diagnostics",
+        "error-definitions",
+        "help-resources",
+        "internationalisation-resources"
+      ]
+    }
+  ],
+  "requires": [
+    {
+      "capability": "ErrorNormalisation",
+      "contractVersion": "^0.1.0",
+      "optional": false,
+      "interfaces": [
+        "normalise-error"
+      ],
+      "purpose": "Safe error projection in every mode; the only package dependency"
+    },
+    {
+      "capability": "Authentication",
+      "contractVersion": "^1",
+      "optional": true,
+      "interfaces": [
+        "authentication-assertion"
+      ],
+      "purpose": "Required for protected exposure"
+    },
+    {
+      "capability": "Identity",
+      "contractVersion": "^1",
+      "optional": true,
+      "interfaces": [
+        "standing-query"
+      ],
+      "purpose": "Required for protected exposure"
+    },
+    {
+      "capability": "Authorisation",
+      "contractVersion": "^4",
+      "optional": true,
+      "interfaces": [
+        "access-decision"
+      ],
+      "purpose": "Required for protected routes, restricted documentation and diagnostics"
+    },
+    {
+      "capability": "IamIntegration",
+      "contractVersion": null,
+      "contractStatus": "unpublished",
+      "optional": true,
+      "interfaces": [
+        "caller-resolution",
+        "access-decision-port"
+      ],
+      "purpose": "Optional equivalent suite binding of the caller and decision ports"
+    },
+    {
+      "capability": "Clock",
+      "contractVersion": "^1",
+      "optional": true,
+      "interfaces": [
+        "current-time"
+      ],
+      "purpose": "Required for time-dependent authority, evidence or shared limits"
+    },
+    {
+      "capability": "Configuration",
+      "contractVersion": "^1",
+      "optional": true,
+      "interfaces": [
+        "setting-declaration",
+        "effective-settings"
+      ],
+      "purpose": "Required in governed settings mode"
+    },
+    {
+      "capability": "Workflow",
+      "contractVersion": null,
+      "contractStatus": "unpublished",
+      "optional": true,
+      "interfaces": [
+        "procedure-requirement-evidence",
+        "approval-case",
+        "approval-outcome"
+      ],
+      "purpose": "Required when a selected operation is coordinated"
+    },
+    {
+      "capability": "SiteHosting",
+      "contractVersion": null,
+      "contractStatus": "unpublished",
+      "optional": true,
+      "interfaces": [
+        "hostname-resolution",
+        "site-binding"
+      ],
+      "purpose": "Required for multi-site exposure"
+    },
+    {
+      "capability": "Audit",
+      "contractVersion": null,
+      "contractStatus": "unpublished",
+      "optional": true,
+      "interfaces": [
+        "evidence-intake"
+      ],
+      "purpose": "Required where accountable custody is mandatory; the candidate contract is not versioned"
+    },
+    {
+      "capability": "Logging",
+      "contractVersion": null,
+      "contractStatus": "unpublished",
+      "optional": true,
+      "interfaces": [
+        "diagnostic-intake"
+      ],
+      "purpose": "Optional diagnostic delivery"
+    },
+    {
+      "capability": "Observability",
+      "contractVersion": null,
+      "contractStatus": "unpublished",
+      "optional": true,
+      "interfaces": [
+        "signal-intake"
+      ],
+      "purpose": "Optional telemetry delivery"
+    },
+    {
+      "capability": "SemanticPresentationTheme",
+      "contractVersion": "^1",
+      "optional": true,
+      "interfaces": [
+        "effective-theme"
+      ],
+      "purpose": "Required for the diagnostics screen only"
+    },
+    {
+      "capability": "Ui",
+      "contractVersion": "^0.1.0",
+      "optional": true,
+      "interfaces": [
+        "component-library",
+        "interaction-primitives"
+      ],
+      "purpose": "Required for the diagnostics screen only"
+    }
+  ],
+  "publicExports": [
+    ".",
+    "./contracts",
+    "./server",
+    "./nuxt",
+    "./messages",
+    "./i18n/en-GB.json",
+    "./help/en-GB/consume.md",
+    "./help/en-GB/procedure.md",
+    "./help/en-GB/diagnostics.md",
+    "./help/en-GB/limits.md",
+    "./help/en-GB/failures.md",
+    "./help/en-GB/integration.md",
+    "./resources.json",
+    "./tailwind.css",
+    "./capability"
+  ],
+  "ports": [
+    {
+      "port": "resolveCaller",
+      "optional": true,
+      "purpose": "Required for protected exposure"
+    },
+    {
+      "port": "standing",
+      "optional": true,
+      "purpose": "Required for protected exposure"
+    },
+    {
+      "port": "decide",
+      "optional": true,
+      "purpose": "Required for protected exposure"
+    },
+    {
+      "port": "site",
+      "optional": true,
+      "purpose": "Required for multi-site exposure"
+    },
+    {
+      "port": "time",
+      "optional": true,
+      "purpose": "Required for time-dependent conditions"
+    },
+    {
+      "port": "counter",
+      "optional": true,
+      "purpose": "Required for installation-wide limits"
+    },
+    {
+      "port": "procedure",
+      "optional": true,
+      "purpose": "Required for coordinated operations"
+    },
+    {
+      "port": "settings",
+      "optional": true,
+      "purpose": "Required in governed settings mode"
+    },
+    {
+      "port": "evidence",
+      "optional": true,
+      "purpose": "Required when evidenceRequired"
+    },
+    {
+      "port": "diagnostics",
+      "optional": true,
+      "purpose": "Diagnostic delivery"
+    },
+    {
+      "port": "signals",
+      "optional": true,
+      "purpose": "Telemetry delivery"
+    }
+  ],
+  "integration": {
+    "composition": "one composeApiGateway call with host-selected source contributions and ports; no store, service or network hop",
+    "consumers": "call exposed HTTP operations of their sources; never import gateway or source internals"
+  }
+}
