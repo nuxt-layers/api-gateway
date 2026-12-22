@@ -4,40 +4,40 @@ The external documents API Gateway relies on. Other documents name these entries
 
 ## Governing architecture
 
-Normative. Reviewed at `nuxt-layers/architecture` commit `c557f8a2fd302d4870723e876b68d8cbd1229fa0`.
+Normative. Reviewed at `nuxt-layers/architecture` commit `129040f32e7c09b5139d2691a8813e426874c385`.
 
 | Entry | Governs | Verified reference |
 |---|---|---|
-| Architecture instructions | Machine-assisted development entry point | [AGENTS.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/AGENTS.md) |
-| Architecture hierarchy | Document authority | [README.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/README.md) |
-| Development protocol | Development method and acceptance gates | [CONTRIBUTING.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/CONTRIBUTING.md) |
-| Conceptual design | Purpose, behaviour, boundaries and acceptance conditions | [compositions-record.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/compositions/api-gateway/compositions-record.md) |
-| Conceptual descriptor | Declared relationships | [artefact.json](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/compositions/api-gateway/artefact.json) |
-| Declaration schemas | Manifest, infrastructure and toolchain shapes | [README.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/schemas/README.md) |
-| Capability Standard | Contracts, manifest, repository and procedures | [capability-standard.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/standards/capability-standard.md) |
-| Composition Standard | Host assembly and contributions | [composition-standard.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/standards/composition-standard.md) |
-| Engineering Standard | Source layout and test specification | [engineering-standard.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/standards/engineering-standard.md) |
-| TypeScript Package Standard | Exports and dependencies | [typescript-package-standard.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/standards/typescript-package-standard.md) |
-| Nuxt Layer Standard | The optional Nuxt contribution | [nuxt-layer-standard.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/standards/nuxt-layer-standard.md) |
-| Security Standard | Security baseline | [security-standard.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/standards/security-standard.md) |
-| Privacy Standard | Data protection | [privacy-standard.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/standards/privacy-standard.md) |
-| Identity and Access Standard | Callers, scope and authority | [identity-and-access-standard.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/standards/identity-and-access-standard.md) |
-| Presentation Standard | Diagnostics screen and resources | [presentation-standard.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/standards/presentation-standard.md) |
-| Information architecture | Common information and contract semantics | [information.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/architecture/information.md) |
-| Installation Architecture | Trust boundary and provisioning | [installation-architecture.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/architecture/installation-architecture.md) |
-| ADR-0001 | Composition and modular monolith | [ADR-0001-capability-repositories-and-composition-shells.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0001-capability-repositories-and-composition-shells.md) |
-| ADR-0008 | Compatibility and delivery | [ADR-0008-independent-layer-delivery.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0008-independent-layer-delivery.md) |
-| ADR-0009 | Headless core and optional presentation | [ADR-0009-headless-capability-layers.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0009-headless-capability-layers.md) |
-| ADR-0010 | Documentation rules | [ADR-0010-documentation-style.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0010-documentation-style.md) |
-| ADR-0011 | Help and internationalisation | [ADR-0011-content-rich-text-help-and-internationalisation.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0011-content-rich-text-help-and-internationalisation.md) |
-| ADR-0012 | Composition, contract and dependencies | [ADR-0012-trivial-composition.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0012-trivial-composition.md) |
-| ADR-0013 | Toolchain | [ADR-0013-development-toolchain-baseline.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0013-development-toolchain-baseline.md) |
-| ADR-0016 | Composition and acyclic dependencies | [ADR-0016-controlled-layer-specialisation-and-composition.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0016-controlled-layer-specialisation-and-composition.md) |
-| ADR-0017 | Tenant hierarchy | [ADR-0017-tenant-hierarchy-and-accountable-digital-control.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0017-tenant-hierarchy-and-accountable-digital-control.md) |
-| ADR-0018 | Policy and required procedures | [ADR-0018-policy-governance-and-commercial-entitlements.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0018-policy-governance-and-commercial-entitlements.md) |
-| ADR-0019 | Framework independence | [ADR-0019-framework-independent-software-architecture.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0019-framework-independent-software-architecture.md) |
-| ADR-0021 | Machine-assisted development | [ADR-0021-outcome-directed-machine-assisted-development.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0021-outcome-directed-machine-assisted-development.md) |
-| ADR-0022 | Cohesive ownership and information exchange | [ADR-0022-cohesive-domain-architecture-and-shared-information.md](https://github.com/nuxt-layers/architecture/blob/c557f8a2fd302d4870723e876b68d8cbd1229fa0/docs/decisions/ADR-0022-cohesive-domain-architecture-and-shared-information.md) |
+| Architecture instructions | Machine-assisted development entry point | [AGENTS.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/AGENTS.md) |
+| Architecture hierarchy | Document authority | [README.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/README.md) |
+| Development protocol | Development method and acceptance gates | [CONTRIBUTING.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/CONTRIBUTING.md) |
+| Conceptual design | Purpose, behaviour, boundaries and acceptance conditions | [compositions-record.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/compositions/api-gateway/compositions-record.md) |
+| Conceptual descriptor | Declared relationships | [artefact.json](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/compositions/api-gateway/artefact.json) |
+| Declaration schemas | Manifest, infrastructure and toolchain shapes | [README.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/schemas/README.md) |
+| Capability Standard | Contracts, manifest, repository and procedures | [capability-standard.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/standards/capability-standard.md) |
+| Composition Standard | Host assembly and contributions | [composition-standard.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/standards/composition-standard.md) |
+| Engineering Standard | Source layout and test specification | [engineering-standard.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/standards/engineering-standard.md) |
+| TypeScript Package Standard | Exports and dependencies | [typescript-package-standard.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/standards/typescript-package-standard.md) |
+| Nuxt Layer Standard | The optional Nuxt contribution | [nuxt-layer-standard.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/standards/nuxt-layer-standard.md) |
+| Security Standard | Security baseline | [security-standard.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/standards/security-standard.md) |
+| Privacy Standard | Data protection | [privacy-standard.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/standards/privacy-standard.md) |
+| Identity and Access Standard | Callers, scope and authority | [identity-and-access-standard.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/standards/identity-and-access-standard.md) |
+| Presentation Standard | Diagnostics screen and resources | [presentation-standard.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/standards/presentation-standard.md) |
+| Information architecture | Common information and contract semantics | [information.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/architecture/information.md) |
+| Installation Architecture | Trust boundary and provisioning | [installation-architecture.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/architecture/installation-architecture.md) |
+| ADR-0001 | Composition and modular monolith | [ADR-0001-capability-repositories-and-composition-shells.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0001-capability-repositories-and-composition-shells.md) |
+| ADR-0008 | Compatibility and delivery | [ADR-0008-independent-layer-delivery.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0008-independent-layer-delivery.md) |
+| ADR-0009 | Headless core and optional presentation | [ADR-0009-headless-capability-layers.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0009-headless-capability-layers.md) |
+| ADR-0010 | Documentation rules | [ADR-0010-documentation-style.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0010-documentation-style.md) |
+| ADR-0011 | Help and internationalisation | [ADR-0011-content-rich-text-help-and-internationalisation.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0011-content-rich-text-help-and-internationalisation.md) |
+| ADR-0012 | Composition, contract and dependencies | [ADR-0012-trivial-composition.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0012-trivial-composition.md) |
+| ADR-0013 | Toolchain | [ADR-0013-development-toolchain-baseline.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0013-development-toolchain-baseline.md) |
+| ADR-0016 | Composition and acyclic dependencies | [ADR-0016-controlled-layer-specialisation-and-composition.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0016-controlled-layer-specialisation-and-composition.md) |
+| ADR-0017 | Tenant hierarchy | [ADR-0017-tenant-hierarchy-and-accountable-digital-control.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0017-tenant-hierarchy-and-accountable-digital-control.md) |
+| ADR-0018 | Policy and required procedures | [ADR-0018-policy-governance-and-commercial-entitlements.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0018-policy-governance-and-commercial-entitlements.md) |
+| ADR-0019 | Framework independence | [ADR-0019-framework-independent-software-architecture.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0019-framework-independent-software-architecture.md) |
+| ADR-0021 | Machine-assisted development | [ADR-0021-outcome-directed-machine-assisted-development.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0021-outcome-directed-machine-assisted-development.md) |
+| ADR-0022 | Cohesive ownership and information exchange | [ADR-0022-cohesive-domain-architecture-and-shared-information.md](https://github.com/nuxt-layers/architecture/blob/129040f32e7c09b5139d2691a8813e426874c385/docs/decisions/ADR-0022-cohesive-domain-architecture-and-shared-information.md) |
 
 ## Infrastructure
 

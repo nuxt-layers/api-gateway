@@ -6,7 +6,7 @@
 | Implementation | None. No package, export, route or screen described here exists |
 | Release | None |
 | Verification | None. No conformance, security or performance claim |
-| Package distribution | `@nuxt-layers/api-gateway` is the intended package. It depends on owner acceptance of the matching clarification to design decision API-01 |
+| Package distribution | `@nuxt-layers/api-gateway` is the intended package, approved by design decision API-02. Nothing is published |
 
 **In short:** an optional application composition that exposes selected public operations of other artefacts over HTTP through one secure, predictable boundary. It owns no business data and grants no permission.
 
