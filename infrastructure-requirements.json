@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "artefact": "api-gateway",
+  "requirements": [
+    {
+      "id": "external-ingress",
+      "kind": "ingress",
+      "port": "createApiGatewayHandler connection (peerAddress, secure) with settings trustedHosts and trustedProxies",
+      "contract": "CONTRACT.md",
+      "compatibility": "HTTP/1.1 or later with TLS at an approved listener; exact host routing; an explicit trusted proxy chain that overwrites forwarding headers; header, size and connection limits no looser than the gateway's; readiness-based admission and withdrawal. Required for operational external exposure",
+      "optional": false,
+      "failureBehavior": "Refuse requests whose transport, host or proxy chain cannot be verified and report unavailable; never trust public forwarding headers or serve protected exposure without TLS."
+    },
+    {
+      "id": "shared-admission-counter",
+      "kind": "atomic-counter",
+      "port": "ApiGatewayPorts.counter",
+      "contract": "CONTRACT.md",
+      "compatibility": "Installation-scoped atomic check-and-increment over fixed windows with per-key expiry, shared by every serving instance. Required only when counterScope is installation",
+      "optional": true,
+      "failureBehavior": "In installation scope refuse affected requests as unavailable; never fall back to per-replica counting.",
+      "absenceBehavior": "Replica scope counts per instance and reports that scope; an installation-scope candidate is refused at validation."
+    },
+    {
+      "id": "utc-assurance",
+      "kind": "utc-synchronisation",
+      "port": "ApiGatewayPorts.time",
+      "contract": "CONTRACT.md",
+      "compatibility": "Infrastructure-owned UTC synchronisation with current assurance evidence, supplied by the host. Required for time-dependent authority or evidence and for installation-wide counting; request deadlines use monotonic time",
+      "optional": true,
+      "failureBehavior": "Refuse time-dependent operations when time or its assurance is unavailable or unqualified; never substitute an unverified clock.",
+      "absenceBehavior": "Routes and replica limits with no time-dependent condition operate; activation refuses selections that need qualified time."
+    }
+  ]
+}
