@@ -812,7 +812,7 @@ All are consumed through the ports above; API Gateway imports only Error Normali
 | Configuration `setting-declaration`, `effective-settings` | Declarations and values; Configuration | Governed mode only | Outstanding: no published workload read for deployment-scope settings |
 | Audit `evidence-intake` | Assertion → receipt; Audit | Before mandatory changes | Assertion matches `submit`. Outstanding: it cannot carry previous revision or approval reference required by the design |
 | Workflow `procedure-requirement-evidence`, `approval-case`, `approval-outcome` | Intent → case reference → qualification; Workflow owns cases, source owns evidence use | Admit before acknowledging; qualify before dispatch | Outstanding: unpublished |
-| Site Hosting `hostname-resolution`, `site-binding` | Authority → site; Site Hosting | Multi-site only; fail closed | Outstanding: unpublished |
+| Site Hosting `hostname-resolution`, `site-binding` | Authority → site; Site Hosting | Multi-site only; fail closed | Published target (compatibility 1): Site Hosting's `apiGatewaySite` adapter satisfies `site` |
 | Logging `diagnostic-intake`; Observability `signal-intake` | Records and signals; producer until accepted | Best effort unless required | Outstanding: unpublished |
 | Theme Manager `effective-theme`; UI `component-library` | Theme classes and components | Diagnostics screen only | Uses published vocabulary and components |
 | Integrations | Source-owned callback contract | No gateway runtime dependency | Outstanding: unpublished |
