@@ -54,7 +54,7 @@ Normative for the interaction named, at the revision reviewed. A reviewed contra
 
 | Entry | Relied on for | Verified reference |
 |---|---|---|
-| Site Hosting contract | `hostname-resolution`, `site-binding`; target only | [CONTRACT.md](https://github.com/nuxt-layers/site-hosting/blob/876e04fa097ab662825533c04007e0e5c0aae1bf/CONTRACT.md) |
+| Site Hosting contract | `hostname-resolution`, `site-binding`; target only | [CONTRACT.md](https://github.com/nuxt-layers/site-hosting/blob/025e737eba8055535925ca6953c23e9ab22d1392/CONTRACT.md) |
 | Error Normalisation contract | Published package interface | [CONTRACT.md](https://github.com/nuxt-layers/error-normalisation/blob/0f9b3c3eb33f63113232e470ea3c896a07037191/CONTRACT.md) |
 | Authentication contract | `authentication-assertion` | [CONTRACT.md](https://github.com/nuxt-layers/authentication/blob/b63c122d4ea0533b4a52be6aeefc5db2ad9c2d91/CONTRACT.md) |
 | Identity contract | Standing and identifiers | [CONTRACT.md](https://github.com/nuxt-layers/identity/blob/7cfb0d0bc6ebb824575827798e5507f4a511db57/CONTRACT.md) |
