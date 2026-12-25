@@ -50,10 +50,11 @@ Normative. Reviewed at `nuxt-layers/infrastructure` commit `a6836cea3c0758c5b3fa
 
 ## Consumed contracts
 
-Normative for the interaction named, at the revision reviewed. A reviewed contract is not evidence of an available or accepted provider. Workflow, Site Hosting, Logging, Observability and Integrations had published none.
+Normative for the interaction named, at the revision reviewed. A reviewed contract is not evidence of an available or accepted provider. Workflow, Logging, Observability and Integrations had published none.
 
 | Entry | Relied on for | Verified reference |
 |---|---|---|
+| Site Hosting contract | `hostname-resolution`, `site-binding`; target only | [CONTRACT.md](https://github.com/nuxt-layers/site-hosting/blob/876e04fa097ab662825533c04007e0e5c0aae1bf/CONTRACT.md) |
 | Error Normalisation contract | Published package interface | [CONTRACT.md](https://github.com/nuxt-layers/error-normalisation/blob/0f9b3c3eb33f63113232e470ea3c896a07037191/CONTRACT.md) |
 | Authentication contract | `authentication-assertion` | [CONTRACT.md](https://github.com/nuxt-layers/authentication/blob/b63c122d4ea0533b4a52be6aeefc5db2ad9c2d91/CONTRACT.md) |
 | Identity contract | Standing and identifiers | [CONTRACT.md](https://github.com/nuxt-layers/identity/blob/7cfb0d0bc6ebb824575827798e5507f4a511db57/CONTRACT.md) |
